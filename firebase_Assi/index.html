@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+
+  <div class="signup-card">
+
+    <div class="signup-heading">
+      <h1>Create Account</h1>
+    </div>
+
+
+    <input type="email" id="email" placeholder="Enter Your Email" required>
+    <br><br>
+    <input type="password" id="password" placeholder="Enter Your Password" required>
+    <br><br>
+    <input type="text" id="name" placeholder="Enter Your  Name" required>
+    <br><br>
+    <input type="number" name="contactNo" id="contactNo" placeholder="Enter Your ContentNo:" required> <br><br>
+
+
+    <input type="date" id="age" placeholder="Select Date of Birth" required>
+    <br><br>
+
+    <input type="text" id="cnic" placeholder="Enter Your CNIC" maxlength="15" inputmode="numeric" required>
+    <br><br>
+
+    <label>Gender:</label>
+
+    <input type="radio" name="gender" id="male" value="Male" required>
+    <label for="male">Male</label>
+
+    <input type="radio" name="gender" id="female" value="Female" required>
+    <label for="female">Female</label>
+
+    <input type="radio" name="gender" id="other" value="Other" required>
+    <label for="other">Other</label> <br><br>
+
+    <input type="file" id="imageUpload" />
+    <img src="" alt="" id="imageView">
+
+
+    <br><br>
+    <button id="signup">Signup</button> <br><br>
+    <p>Already have an Account? <button><a href="./login.html">login</a></button> </p>
+
+
+
+    <script type="module" src="./app.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+
+    <style>
+        /* home.css */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #fff8f0;
+        }
+
+        /* Top bar */
+        .mainDiv {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 40px;
+            background-color: #1b1f3b;
+            border-bottom: 4px solid #e5543a;
+        }
+
+        .one h1 {
+            color: #fff8f0;
+            font-size: 22px;
+        }
+
+        /* Profile image */
+        #image {
+            width: 45px;
+            height: 45px;
+            border-radius: 50%;
+            border: 2px solid #e5543a;
+        }
+
+        /* Dropdown */
+        .dropdown-menu {
+            background-color: #fff8f0;
+            border-top: 4px solid #e5543a;
+        }
+
+        .dropdown-item {
+            color: #1b1f3b;
+        }
+
+        .dropdown-item:hover {
+            background-color: #e5543a;
+            color: white;
+        }
+
+        /* Add To Cart Table */
+        #addToCard {
+            width: 90%;
+            margin: 40px auto;
+            border-collapse: collapse;
+            background-color: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 3px 12px rgba(0, 0, 0, 0.1);
+        }
+
+        /* Table Heading */
+        #addToCard tr:first-child {
+            background-color: #1b1f3b;
+            color: #fff8f0;
+        }
+
+        #addToCard td {
+            padding: 15px;
+            text-align: center;
+            border: 1px solid #eee;
+            color: #1b1f3b;
+        }
+
+        /* Table Heading Text */
+        #addToCard tr:first-child td {
+            color: #fff8f0;
+            font-weight: bold;
+            font-size: 15px;
+            border: 1px solid #343957;
+        }
+
+        /* Table Rows */
+        #addToCard tr:not(:first-child):hover {
+            background-color: #fff0e8;
+        }
+
+        /* Product Images */
+        #addToCard img {
+            width: 65px;
+            height: 65px;
+            object-fit: contain;
+        }
+
+        /* Responsive Table */
+        @media (max-width: 768px) {
+            #addToCard {
+                width: 98%;
+                margin: 25px auto;
+            }
+
+            #addToCard td {
+                padding: 10px 6px;
+                font-size: 12px;
+            }
+
+            #addToCard img {
+                width: 45px;
+                height: 45px;
+            }
+        }
+    </style>
+
+
+</head>
+
+<body>
+    <div class="mainDiv">
+        <div class="one">
+            <h1 id="name">Loading...</h1>
+
+        </div>
+
+
+        <div class="two">
+            <a href="#" role="button" data-bs-toggle="dropdown" data-bs-offset="0,40" aria-expanded="false">
+                <img src="" alt="" id="image">
+            </a>
+
+            <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="#">Profile</a></li>
+                <li><a class="dropdown-item" href="#">Settings</a></li>
+                <li><a class="dropdown-item" href="./home.html">Product Catregories</a></li>
+                <li>
+                    <hr class="dropdown-divider">
+                </li>
+                <li><a class="dropdown-item" onclick="logOut()">Logout</a></li>
+            </ul>
+
+        </div>
+
+    </div>
+
+    <table id="addToCard">
+        <tr>
+            <td>S:No:</td>
+            <td>Picture</td>
+            <td>Name</td>
+            <td>Category</td>
+            <td>Price</td>
+            <td>Quantity</td>
+        </tr>
+    </table>
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+        crossorigin="anonymous"></script>
+
+
+    <script type="module" src="./addtoCard.js"></script>
+</body>
+
+</html>

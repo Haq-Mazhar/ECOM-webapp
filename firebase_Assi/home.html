@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+
+    <style>
+        /* home.css */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #fff8f0;
+        }
+
+        /* Top bar */
+        .mainDiv {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 40px;
+            background-color: #1b1f3b;
+            border-bottom: 4px solid #e5543a;
+        }
+
+        .one h1 {
+            color: #fff8f0;
+            font-size: 22px;
+        }
+
+        /* Profile image */
+        #image {
+            width: 45px;
+            height: 45px;
+            border-radius: 50%;
+            border: 2px solid #e5543a;
+        }
+
+        /* Dropdown */
+        .dropdown-menu {
+            background-color: #fff8f0;
+            border-top: 4px solid #e5543a;
+        }
+
+        .dropdown-item {
+            color: #1b1f3b;
+        }
+
+        .dropdown-item:hover {
+            background-color: #e5543a;
+            color: white;
+        }
+
+        /* Cards area */
+        .category {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            padding: 30px;
+        }
+
+        .category>div {
+            width: 250px;
+            background-color: white;
+            border-top: 5px solid #e5543a;
+            border-radius: 12px;
+            padding: 15px;
+            margin: 15px;
+            text-align: center;
+        }
+
+        .category img {
+            width: 100%;
+            height: 180px;
+            object-fit: contain;
+        }
+
+        .category button {
+            background-color: #372f2eee;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 30px;
+            font-weight: bold;
+        }
+
+        .category button:hover {
+            background-color: #e5543a;
+        }
+    </style>
+
+
+</head> 
+<body>
+
+    <div class="mainDiv">
+        <div class="one">
+            <h1 id="name">Loading...</h1>
+
+        </div>
+        <div class="two">
+            <a href="#" role="button" data-bs-toggle="dropdown" data-bs-offset="0,40" aria-expanded="false">
+                <img src="" alt="" id="image">
+            </a>
+
+            <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="#">Profile</a></li>
+                <li><a class="dropdown-item" href="#">Settings</a></li>
+                <!-- <li><a class="dropdown-item" href="./addtoCard.html">AddTocard</a></li> -->
+                <li>
+                    <hr class="dropdown-divider">
+                </li>
+                <li><a class="dropdown-item" onclick="logOut()">Logout</a></li>
+            </ul>
+
+        </div>
+
+    </div>
+    <div class="category" id="category"></div>
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+        crossorigin="anonymous"></script>
+
+
+    <script type="module" src="./home.js"></script>
+</body>
+
+</html>

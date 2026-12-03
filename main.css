@@ -1,0 +1,67 @@
+ * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #1b1f3b;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.portal-card {
+    width: 380px;
+    background-color: #fff8f0;
+    border-top: 6px solid #e5543a;
+    border-radius: 12px;
+    padding: 45px 30px;
+    text-align: center;
+}
+
+.portal-header h2 {
+    margin-bottom: 8px;
+    color: #1b1f3b;
+    font-size: 28px;
+}
+
+.portal-header p {
+    margin-bottom: 30px;
+    color: #7a7a8c;
+    font-size: 14px;
+}
+
+.portal-actions a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 14px;
+    border-radius: 30px;
+    margin-bottom: 15px;
+    font-weight: bold;
+}
+
+.portal-actions a:last-child {
+    margin-bottom: 0;
+}
+
+/* UserApp button */
+.btn-primary {
+    background-color: #372f2eee;
+}
+
+.btn-primary:hover {
+    background-color: #e5543a;
+}
+
+/* Admin Dashboard button */
+.btn-secondary {
+    background-color: #372f2eee;
+}
+
+.btn-secondary:hover {
+    background-color: #e5543a;
+}

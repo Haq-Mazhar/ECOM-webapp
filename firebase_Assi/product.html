@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+
+    <style>
+        img {
+            width: 100%;
+            height: 250px;
+        }
+
+        /* General CSS */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #fff8f0;
+        }
+
+        /* Top bar */
+        .mainDiv {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 40px;
+            background-color: #1b1f3b;
+            border-bottom: 4px solid #e5543a;
+        }
+
+        .one h1 {
+            color: #fff8f0;
+            font-size: 22px;
+        }
+
+        /* Profile image */
+        #image {
+            width: 45px;
+            height: 45px;
+            border-radius: 50%;
+            border: 2px solid #e5543a;
+        }
+
+        /* Dropdown */
+        .dropdown-menu {
+            background-color: #fff8f0;
+            border-top: 4px solid #e5543a;
+        }
+
+        .dropdown-item {
+            color: #1b1f3b;
+        }
+
+        .dropdown-item:hover {
+            background-color: #e5543a;
+            color: white;
+        }
+
+        /* Category Heading */
+        #categoryName {
+            color: #1b1f3b;
+            font-size: 26px;
+            font-weight: bold;
+            margin: 30px 0;
+        }
+
+        /* Product Area */
+        #products {
+            padding: 15px;
+        }
+
+        /* Product Images */
+        #products img {
+            width: 100%;
+            height: 180px;
+            object-fit: contain;
+            margin-bottom: 15px;
+        }
+
+        /* Product Cards */
+        #products .col,
+        #products [class*="col-"] {
+            margin-bottom: 25px;
+        }
+
+        #products .card {
+            background-color: white;
+            border: none;
+            border-top: 5px solid #e5543a;
+            border-radius: 12px;
+            padding: 15px;
+            text-align: center;
+            height: 100%;
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+            transition: 0.3s;
+        }
+
+        #products .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+        }
+
+        /* Product Title */
+        #products .card-title {
+            color: #1b1f3b;
+            font-size: 18px;
+            font-weight: bold;
+        }
+
+        /* Product Description */
+        #products .card-text {
+            color: #555;
+            font-size: 14px;
+        }
+
+        /* Product Price */
+        #products .price {
+            color: #e5543a;
+            font-size: 18px;
+            font-weight: bold;
+        }
+
+        /* Product Buttons */
+        #products button {
+            background-color: #372f2eee;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 30px;
+            font-weight: bold;
+        }
+
+        #products button:hover {
+            background-color: #e5543a;
+        }
+
+        /* Loading */
+        #loading {
+            color: #1b1f3b;
+            font-size: 22px;
+            margin-top: 30px;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .mainDiv {
+                padding: 15px 20px;
+            }
+
+            #categoryName {
+                font-size: 22px;
+            }
+
+            #products img {
+                height: 150px;
+            }
+        }
+    </style>
+
+</head>
+
+<body>
+    <div class="mainDiv">
+        <div class="one">
+            <h1 id="name">Loading...</h1>
+
+        </div>
+        <div class="two">
+            <a href="#" role="button" data-bs-toggle="dropdown" data-bs-offset="0,40" aria-expanded="false">
+                <img src="" alt="" id="image">
+            </a>
+
+            <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="#">Profile</a></li>
+                <li><a class="dropdown-item" href="#">Settings</a></li>
+                <li><a class="dropdown-item" href="./addtoCard.html">AddTocard</a></li>
+                <li>
+                    <hr class="dropdown-divider">
+                </li>
+                <li><a class="dropdown-item" onclick="logOut()">Logout</a></li>
+            </ul>
+
+        </div>
+
+    </div>
+    <h2 id="categoryName" class="text-center">Category Name: </h2>
+
+    <div class="container">
+        <div class="row" id="products">
+            <h1 class="text-center" id="loading">loading.......</h1>
+
+        </div>
+
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+        crossorigin="anonymous"></script>
+
+    <script src="./product.js" type="module"></script>
+</body>
+
+</html>

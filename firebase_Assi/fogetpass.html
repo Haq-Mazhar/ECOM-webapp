@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forget Password</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            min-height: 100vh;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: Arial, sans-serif;
+
+            background:
+                radial-gradient(circle at 15% 20%, rgba(92, 119, 148, 0.30), transparent 32%),
+                radial-gradient(circle at 85% 80%, rgba(51, 73, 92, 0.40), transparent 35%),
+                linear-gradient(135deg, #1C2B40 0%, #2C3E5C 50%, #33495C 100%);
+        }
+
+        .forget-card {
+            width: 100%;
+            max-width: 440px;
+            padding: 45px 40px;
+            background: #ffffff;
+            border: 1px solid #dce4ec;
+            border-radius: 20px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .forget-card::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 5px;
+
+            background: linear-gradient(90deg, #2C3E5C, #7189a3, #33495C);
+        }
+
+        .forget-heading {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .forget-heading h1 {
+            font-size: 31px;
+            font-weight: 500;
+            color: #2C3E5C;
+            margin-bottom: 10px;
+        }
+
+        .forget-heading p {
+            font-size: 13px;
+            color: #778596;
+            line-height: 1.7;
+        }
+
+        #email {
+            width: 100%;
+            height: 50px;
+            padding: 0 15px;
+            margin-bottom: 20px;
+
+            border: 1px solid #dce3ea;
+            border-radius: 9px;
+            outline: none;
+
+            background: #f5f7fa;
+            color: #293d5c;
+
+            font-size: 13px;
+            font-family: inherit;
+
+            transition: all 0.25s ease;
+        }
+
+        #email:focus {
+            border-color: #526e8c;
+            background: #ffffff;
+        }
+
+        #email::placeholder {
+            color: #929eab;
+        }
+
+        #forgetlink {
+            width: 100%;
+            height: 51px;
+            border: none;
+            border-radius: 9px;
+            background: linear-gradient(120deg, #2C3E5C, #33495C);
+            color: #ffffff;
+            font-size: 15px;
+            font-weight: 700;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        #forgetlink:hover {
+            background: linear-gradient(120deg, #1C2B40, #293d5c);
+            box-shadow: 0 9px 22px rgba(28, 43, 64, 0.30);
+            transform: translateY(-2px);
+        }
+
+        #forgetlink:active {
+            transform: translateY(0);
+        }
+
+        .forget-card>button {
+            width: 100%;
+            height: 49px;
+            margin-top: 14px;
+            border: 1px solid #c5d0dc;
+            border-radius: 9px;
+            background: #eef2f7;
+            color: #2C3E5C;
+            font-size: 14px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .forget-card>button a {
+            display: flex;
+            width: 100%;
+            height: 100%;
+            justify-content: center;
+            align-items: center;
+            color: #2C3E5C;
+            text-decoration: none;
+            transition: all 0.3s ease;
+        }
+
+        .forget-card>button:hover {
+            background: #2C3E5C;
+            border-color: #2C3E5C;
+        }
+
+        .forget-card>button:hover a {
+            color: #ffffff;
+        }
+
+        @media (max-width: 550px) {
+            .forget-card {
+                padding: 35px 22px;
+                border-radius: 16px;
+            }
+
+            .forget-heading h1 {
+                font-size: 25px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="forget-card">
+
+        <div class="forget-heading">
+            <h1>Forgot Password?</h1>
+            <p>Enter your registered email address. We'll send you a password reset link.</p>
+        </div>
+
+        <input type="email" name="" id="email" placeholder="Enter Your Email" required>
+
+        <button id="forgetlink">Send Reset Link</button>
+
+        <button>
+            <a href="./login.html">Back to Login</a>
+        </button>
+
+    </div>
+
+    <script type="module" src="./forgetpass.js"></script>
+
+</body>
+</html>
